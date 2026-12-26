@@ -67,6 +67,6 @@ python main.py
 
 ## Developer
 
-Developed as part of the CodeAlpha Python Programming Internship.
+Developed as part of the CodeAlpha Artificial Intelligence (AI) Internship.
 
 GitHub: https://github.com/siddhusingh21467-lab
